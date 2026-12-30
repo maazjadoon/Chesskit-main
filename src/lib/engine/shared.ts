@@ -19,7 +19,8 @@ export const isMultiThreadSupported = () => {
 };
 
 export const isIosDevice = () =>
-  typeof navigator !== "undefined" && /iPhone|iPad|iPod/i.test(navigator.userAgent);
+  typeof navigator !== "undefined" &&
+  /iPhone|iPad|iPod/i.test(navigator.userAgent);
 
 export const isMobileDevice = () =>
   typeof navigator !== "undefined" &&
