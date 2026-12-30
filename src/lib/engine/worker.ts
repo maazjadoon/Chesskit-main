@@ -62,8 +62,7 @@ export const getRecommendedWorkersNb = (): number => {
     Math.floor((hardwareConcurrency * 2) / 3)
   );
 
-  const maxWorkersNbFromMemory =
-    Math.max(1, Math.round(deviceMemory));
+  const maxWorkersNbFromMemory = Math.max(1, Math.round(deviceMemory));
 
   const maxWorkersNbFromDevice = isIosDevice() ? 2 : isMobileDevice() ? 4 : 8;
 
